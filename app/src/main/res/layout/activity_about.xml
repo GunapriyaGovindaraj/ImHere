@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:id="@+id/about_logo"
+            android:layout_width="165dp"
+            android:layout_height="131dp"
+            android:layout_marginTop="20dp"
+            android:contentDescription="Im Here Logo"
+            android:src="@drawable/im_here_logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Im Here"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#008080"
+            android:layout_marginTop="12dp" />
+
+
+        <View
+            android:layout_width="50dp"
+            android:layout_height="3dp"
+            android:background="#008080"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="What is Im Here?"
+                    android:textStyle="bold"
+                    android:textColor="#2C3E50"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A dedicated health and safety companion designed to protect users during medical emergencies and ensure timely medication."
+                    android:textColor="#5D6D7E"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Key Safety Features"
+                    android:textStyle="bold"
+                    android:textColor="#2C3E50"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🚨 Emergency SOS Button"
+                    android:textStyle="bold"
+                    android:textColor="#008080" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="When the SOS button is clicked, the app instantly initiates a call to the Ambulance. Simultaneously, it sends an SMS to the Ambulance containing your precise GPS location and your vital User Setup information (Name, Age, Blood Group, and Address) and also send SMS to your family members to notify them of the emergency containing your location."
+                    android:layout_marginBottom="16dp"
+                    android:textColor="#5D6D7E" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="⏳ 5-Minute Safety Check"
+                    android:textStyle="bold"
+                    android:textColor="#008080" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="If a medicine alarm is missed, the app waits for 5 minutes. If no action is taken, an automatic alert message is sent to your family contacts to ensure you are safe."
+                    android:layout_marginBottom="16dp"
+                    android:textColor="#5D6D7E" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="💊 Medicine Intake History"
+                    android:textStyle="bold"
+                    android:textColor="#008080" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The app maintains a detailed history of your medication intake to help you and your doctor track your health progress."
+                    android:textColor="#5D6D7E" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Developed by Im Here Team"
+            android:layout_marginTop="30dp"
+            android:textColor="#008080"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Created with ❤️ for a safer world."
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="20dp"
+            android:textColor="#BDC3C7"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>

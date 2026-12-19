@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/alike_angular</item>
+        <item>@font/candal</item>
+        <item>@font/chela_one</item>
+        <item>@font/jua</item>
+    </array>
+</resources>

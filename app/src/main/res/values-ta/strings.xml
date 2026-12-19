@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">நான் இங்கே இருக்கிறேன்</string>
+    <string name="im_here">நான் இங்கே இருக்கிறேன்</string>
+    <string name="today_s_medicine">இன்றைய மருந்துகள் 💊</string>
+    <string name="shake_sos">குலுக்கல் SOS</string>
+    <string name="emergency">அவசரநிலை 🔔</string>
+    <string name="alarm_history">அலாரம் வரலாறு</string>
+    <string name="intake_history">மருந்து உட்கொள்ளும் வரலாறு</string>
+    <string name="select_blood">இரத்த வகையைத் தேர்ந்தெடுக்கவும் ▼</string>
+
+    <string name="med_name_label">மருந்தின் பெயர்:</string>
+    <string name="purpose_label">காரணம்:</string>
+    <string name="notes_label">குறிப்புகள்:</string>
+    <string name="intaker_name_label">நோயாளி பெயர்:</string>
+    <string name="time_label">நேரம்:</string>
+    <string name="date_label">தேதி:</string>
+    <string name="set_time">நேரத்தை அமை</string>
+    <string name="set_date">தேதியை அமை</string>
+    <string name="frequency_label">அதிர்வெண்:</string>
+    <string name="daily">தினமும்</string>
+    <string name="weekly">வாரம் ஒருமுறை</string>
+    <string name="dosage_label">அளவு:</string>
+    <string name="alarm_label">அலாரம்:</string>
+    <string name="set_alarm_tone">ஒலியை அமை</string>
+    <string name="save_alarm">சேமி ⏰</string>
+    <string name="edit_alarm">திருத்து</string>
+    <string name="add_medicine_title">மருந்தைச் சேர் 💊</string>
+    <string name="mon">திங்கள்</string>
+    <string name="tue">செவ்வாய்</string>
+    <string name="wed">புதன்</string>
+    <string name="thu">வியாழன்</string>
+    <string name="fri">வெள்ளி</string>
+    <string name="sat">சனி</string>
+    <string name="sun">ஞாயிறு</string>
+
+    <string-array name="blood_groups">
+        <item>இரத்த வகையைத் தேர்ந்தெடுக்கவும் ▼</item>
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>O+</item>
+        <item>O-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+    </string-array>
+</resources>

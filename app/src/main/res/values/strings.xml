@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Im Here</string>
+    <string name="im_here">I\'M HERE 💊</string>
+    <string name="today_s_medicine">Today\'s Medicine 💊</string>
+    <string name="shake_sos">Shake SOS</string>
+    <string name="emergency">EMERGENCY 🔔</string>
+    <string name="alarm_history">Alarm History</string>
+    <string name="intake_history">Medicine Intake History</string>
+    <string name="select_blood">Select Blood ▼</string>
+    
+    <string name="med_name_label">Med Name:</string>
+    <string name="purpose_label">Purpose:</string>
+    <string name="notes_label">Notes:</string>
+    <string name="intaker_name_label">Intaker Name:</string>
+    <string name="time_label">Time:</string>
+    <string name="date_label">Date:</string>
+    <string name="set_time">Set Time</string>
+    <string name="set_date">Set Date</string>
+    <string name="frequency_label">Frequency:</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="dosage_label">Dosage:</string>
+    <string name="alarm_label">Alarm:</string>
+    <string name="set_alarm_tone">Set Tone</string>
+    <string name="save_alarm">Save ⏰</string>
+    <string name="edit_alarm">Edit</string>
+    <string name="add_medicine_title">Add Medicine 💊</string>
+    <string name="mon">Mon</string>
+    <string name="tue">Tue</string>
+    <string name="wed">Wed</string>
+    <string name="thu">Thu</string>
+    <string name="fri">Fri</string>
+    <string name="sat">Sat</string>
+    <string name="sun">Sun</string>
+    
+    <string name="your_info">Your Info👤</string>
+    <string name="name_hint">(Enter full name)</string>
+    <string name="phone_hint">(your number)</string>
+    <string name="age_hint">(your age)</string>
+    <string name="address_hint">(Address)</string>
+    <string name="emergency1_hint">(Emergency 1)</string>
+    <string name="emergency2_hint">(Emergency 2)</string>
+    <string name="ambulance_hint">(Ambulance)</string>
+    <string name="save_label">Save</string>
+
+    <string-array name="blood_groups">
+        <item>Select Blood ▼</item>
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>O+</item>
+        <item>O-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+    </string-array>
+</resources>

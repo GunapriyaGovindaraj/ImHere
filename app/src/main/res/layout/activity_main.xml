@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:drawable/dialog_holo_light_frame"
+    android:orientation="vertical"
+    android:overScrollMode="always"
+    android:scrollbars="horizontal|vertical">
+
+    <LinearLayout
+        android:id="@+id/layout_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/iv"
+            android:layout_width="57dp"
+            android:layout_height="48dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:srcCompat="@drawable/go_back" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:fontFamily="@font/jua"
+            android:gravity="center"
+            android:text="I\'M HERE 💊"
+            android:textAlignment="center"
+            android:textColor="#1976D2"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSetup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Your Info👤"
+            android:textAlignment="center"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etname"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_margin="10dp"
+            android:background="@android:drawable/editbox_dropdown_light_frame"
+            android:ems="10"
+            android:hint="(Enter full name)"
+            android:inputType="text"
+            android:textColor="@color/black"
+            android:textAlignment="center"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/etphone"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:layout_margin="10dp"
+            android:background="@android:drawable/editbox_dropdown_light_frame"
+            android:ems="10"
+            android:hint="(your number)"
+            android:inputType="phone"
+            android:textColor="@color/black"
+            android:textAlignment="center"
+            android:textSize="24sp" />
+
+        <LinearLayout
+            android:id="@+id/layout_2"
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etage"
+                android:layout_width="348dp"
+                android:layout_height="65dp"
+                android:layout_margin="10dp"
+                android:layout_weight="1"
+                android:background="@android:drawable/editbox_dropdown_light_frame"
+                android:ems="10"
+                android:hint="(your age)"
+                android:inputType="number"
+                android:textColor="@color/black"
+                android:textAlignment="center"
+                android:textSize="24sp" />
+
+            <Spinner
+                android:id="@+id/sp_blood_group"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_margin="10dp"
+                android:layout_weight="1"
+                android:textColor="@color/black"
+                android:background="@android:drawable/editbox_dropdown_light_frame"
+                android:spinnerMode="dropdown" />
+
+
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/edaddress"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:layout_margin="10dp"
+            android:background="@android:drawable/editbox_dropdown_light_frame"
+            android:ems="10"
+            android:gravity="start|top"
+            android:hint="(Adderss)"
+            android:inputType="text|textPostalAddress|textMultiLine"
+            android:textColor="@color/black"
+            android:textAlignment="textStart"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/etemergency1"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:layout_margin="10dp"
+            android:background="@android:drawable/editbox_dropdown_light_frame"
+            android:ems="10"
+            android:hint="(Emergency 1)"
+            android:inputType="phone"
+            android:textColor="@color/black"
+            android:textAlignment="center"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/edemergency2"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:layout_margin="10dp"
+            android:background="@android:drawable/editbox_dropdown_light_frame"
+            android:ems="10"
+            android:hint="(Emergency 2)"
+            android:inputType="phone"
+            android:textColor="@color/black"
+            android:textAlignment="center"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/edambulance"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:layout_margin="10dp"
+            android:background="@android:drawable/editbox_dropdown_light_frame"
+            android:ems="10"
+            android:hint="(Ambulance)"
+            android:inputType="phone"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="24sp" />
+
+        <LinearLayout
+            android:id="@+id/layour_3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn1"
+                android:layout_width="82dp"
+                android:layout_height="65dp"
+                android:layout_margin="30dp"
+                android:layout_weight="1"
+                android:backgroundTint="@android:color/holo_green_dark"
+                android:text="Save"
+                android:textSize="24sp"
+                app:rippleColor="#4CAF50" />
+
+            <Button
+                android:id="@+id/btn2"
+                android:layout_width="82dp"
+                android:layout_height="65dp"
+                android:layout_margin="30dp"
+                android:layout_weight="1"
+                android:backgroundTint="@android:color/holo_orange_light"
+                android:text="Edit"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
